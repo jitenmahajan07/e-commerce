@@ -1,0 +1,191 @@
+* {
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  gap: 20px;
+  
+ 
+}
+
+.mytext {
+  width: 90%;
+  max-width: 600px;
+  margin: 20px 0;
+}
+
+.brand-name {
+  font-size: 50px;
+  color: rgb(122, 198, 47);
+}
+
+.face-img {
+  width: 60%;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  width: 90%;
+  max-width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.pro {
+  width: 100%;
+  text-align: center;
+}
+
+.process-img {
+  width: 100%;
+  max-height: 460px;
+}
+
+.mahiti {
+  width: 90%;
+  max-width: 1300px;
+  background: url(https://img.crofarm.com/otipyecom/counter.png) no-repeat center;
+  background-size: cover;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.main,
+.txt {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.number,
+.txts {
+  flex: 1;
+  min-width: 150px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.order-btn {
+  background-color: rgb(122, 198, 47);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.order-btn:hover {
+  background-color: #d35400;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.order-btn:active {
+  transform: scale(0.98);
+  background-color: #e67e22;
+}
+
+
+/* -------- TABLET -------- */
+
+@media (max-width: 768px) {
+
+.content {
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 38px;
+}
+
+.face-img {
+  width: 80%;
+}
+
+.process-img {
+  max-height: 350px;
+}
+
+.card {
+  max-width: 260px;
+}
+
+.main,
+.txt {
+  gap: 15px;
+}
+
+}
+
+
+/* -------- MOBILE -------- */
+
+@media (max-width: 480px) {
+
+.content {
+  padding: 15px;
+}
+
+.brand-name {
+  font-size: 30px;
+}
+
+.mytext {
+  width: 100%;
+}
+
+.face-img {
+  width: 100%;
+}
+
+.card {
+  max-width: 100%;
+}
+
+.process-img {
+  max-height: 250px;
+}
+
+.number,
+.txts {
+  min-width: 100%;
+}
+
+.order-btn {
+  width: 100%;
+  font-size: 14px;
+  padding: 10px;
+}
+
+}

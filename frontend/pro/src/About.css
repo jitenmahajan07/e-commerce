@@ -1,0 +1,115 @@
+.banner{
+    height: auto;
+    width: 80%;
+    margin: 100px auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px;
+}
+
+.first{
+   margin-left: 50px;
+   height: 300px;
+   width: 30%;
+   margin-top: 17px;
+   box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.banner2{
+    height: auto;
+    width: 80%;
+    margin: 100px auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px;
+}
+
+.first2{
+    margin-left: 190px;
+    height: 300px;
+    width: 30%;
+    margin-top: 17px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.topic{
+    font-size: 34px;
+}
+
+.finfo{
+    padding: 20px;
+    margin-left: 180px;
+    height: auto;
+    width: 45%;
+    margin-top: 40px;
+}
+
+.finfo2{
+    padding: 20px;
+    margin-left: 40px;
+    height: auto;
+    width: 45%;
+    margin-top: 40px;
+}
+
+.img-1{
+    height: 300px;
+    width: 100%;
+    border: none;
+}
+
+.p{
+    color: rgb(22, 19, 15);
+    font-weight: 700;
+}
+
+/* -------- TABLET (768px) -------- */
+
+@media (max-width: 768px){
+
+.banner, .banner2{
+    width: 95%;
+    flex-direction: column;
+    margin: 50px auto;
+}
+
+.first, .first2{
+    width: 80%;
+    margin-left: 0;
+}
+
+.finfo, .finfo2{
+    width: 90%;
+    margin-left: 0;
+    text-align: center;
+}
+
+.topic{
+    font-size: 28px;
+}
+
+}
+
+/* -------- MOBILE (480px) -------- */
+
+@media (max-width: 480px){
+
+.first, .first2{
+    width: 100%;
+}
+
+.finfo, .finfo2{
+    width: 100%;
+}
+
+.img-1{
+    height: auto;
+}
+
+.topic{
+    font-size: 24px;
+}
+
+}

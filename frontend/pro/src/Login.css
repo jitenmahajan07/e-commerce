@@ -1,0 +1,177 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f6;
+    padding: 20px;
+}
+
+.login {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.login-field {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.l-input {
+    width: 100%;
+    padding: 12px 15px 12px 50px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 14px;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.l-input:focus {
+    border-color: #4caf50;
+    background: white;
+}
+
+.login__icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 18px;
+}
+
+.button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    background: rgb(155, 237, 72);
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button:hover {
+    background: rgb(155, 237, 72);
+}
+
+.button__text {
+    margin-right: 10px;
+}
+
+.button__icon {
+    font-size: 16px;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+
+a .button {
+    background: transparent;
+    color: black;
+    border: 2px solid rgb(155, 237, 72);
+    padding: 12px;
+}
+
+a .button:hover {
+    background: darkgreen;
+    color: white;
+    border-color: darkgreen;
+}
+
+.Toastify__toast {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.Toastify__toast--success {
+    background: #4caf50;
+}
+
+.Toastify__toast--error {
+    background: #f44336;
+}
+
+
+/* -------- TABLET -------- */
+
+@media (max-width: 768px){
+
+.login{
+    width: 300px;
+    padding: 30px;
+}
+
+h1{
+    font-size: 24px;
+}
+
+.l-input{
+    font-size: 13px;
+}
+
+.button{
+    font-size: 15px;
+}
+
+}
+
+
+/* -------- MOBILE -------- */
+
+@media (max-width: 480px){
+
+.container{
+    padding: 15px;
+}
+
+.login{
+    width: 100%;
+    max-width: 320px;
+    padding: 25px;
+}
+
+h1{
+    font-size: 22px;
+}
+
+.l-input{
+    padding: 10px 12px 10px 45px;
+    font-size: 13px;
+}
+
+.login__icon{
+    font-size: 16px;
+}
+
+.button{
+    font-size: 14px;
+    padding: 10px;
+}
+
+.Toastify__toast{
+    font-size: 12px;
+}
+
+}
